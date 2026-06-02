@@ -1,0 +1,3 @@
+[console_scripts]
+jetson_node = lingbot_pkg.jetson_node:main
+server = lingbot_pkg.server:main
